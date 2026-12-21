@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – Curvezza</title>
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="it" href="privacy-it.html">
+<style>
+  :root { color-scheme: light dark; --fg: #1c1c1c; --bg: #fafafa; --muted: #5a5a5a; --line: #d8d8d8; --accent: #b88a00; --head: #f0f0f0; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e8e8e8; --bg: #141414; --muted: #a8a8a8; --line: #3a3a3a; --accent: #f5c400; --head: #1f1f1f; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 52rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 .25rem; }
+  h2 { font-size: 1.25rem; margin: 2.2rem 0 .6rem; padding-bottom: .3rem; border-bottom: 2px solid var(--accent); }
+  .meta { color: var(--muted); margin: 0 0 1.5rem; }
+  a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 2px; }
+  address { font-style: normal; }
+  .table { overflow-x: auto; margin: 1rem 0; }
+  table { border-collapse: collapse; width: 100%; min-width: 34rem; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: .5rem .6rem; border: 1px solid var(--line); }
+  th { background: var(--head); }
+  ul { padding-left: 1.2rem; }
+  li { margin: .3rem 0; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Datenschutzerklärung – Curvezza</h1>
+<p class="meta">Stand: 21. Dezember 2026 · <a href="privacy-it.html" hreflang="it" lang="it">Versione italiana</a></p>
+
+<p>Curvezza ist eine Offline-Navigations-App für Motorradfahrer. Die App ist so gebaut,
+dass möglichst wenige Daten das Gerät verlassen. Es gibt kein Benutzerkonto, keine
+Werbung, keine Analyse- oder Tracking-Dienste und keinen Server des Anbieters, an den
+Daten übertragen werden.</p>
+
+<h2>Verantwortlicher</h2>
+<address>
+Thomas Hennefuß<br>
+Bandelowstraße 7<br>
+14612 Falkensee<br>
+Deutschland<br>
+E-Mail: <a href="mailto:curvezza@teo110.de">curvezza@teo110.de</a>
+</address>
+
+<h2>1. Daten, die nur auf dem Gerät verarbeitet werden</h2>
+<div class="table"><table>
+<thead><tr><th>Daten</th><th>Zweck</th><th>Speicherort</th></tr></thead>
+<tbody>
+<tr><td>Genauer Standort (GPS)</td><td>Kartenanzeige, Routenführung, Neuberechnung, Reichweitenzählung, Sturzerkennung</td><td>nur im Arbeitsspeicher; letzte Kartenposition in den App-Einstellungen</td></tr>
+<tr><td>Geplante Ziele und Route</td><td>Tourplanung und Navigation</td><td>App-Speicher</td></tr>
+<tr><td>Aufgezeichnete Fahrten (GPX)</td><td>Fahrtenbuch, Export auf Wunsch</td><td>App-Ordner „tracks“ (per USB erreichbar)</td></tr>
+<tr><td>Einstellungen (Reichweite, Notfallkontakt, optionaler Tankerkönig-Schlüssel)</td><td>Funktion der App</td><td>App-Einstellungen</td></tr>
+<tr><td>Beschleunigungssensor</td><td>Sturzerkennung (nur wenn eingeschaltet, nur während einer Fahrt)</td><td>wird nicht gespeichert</td></tr>
+</tbody>
+</table></div>
+<p>Diese Daten werden nicht an den Anbieter übertragen. Eine Cloud-Sicherung der
+App-Daten ist abgeschaltet. Beim Deinstallieren der App werden alle Daten gelöscht.</p>
+
+<h2>2. Übertragungen an Dienste Dritter (nur bei Internetverbindung)</h2>
+<p>Die App ruft folgende öffentliche Dienste direkt auf. Dabei wird technisch bedingt die
+IP-Adresse des Geräts an den jeweiligen Dienst übermittelt. Es werden keine
+Kennungen des Geräts oder der Person übertragen.</p>
+<div class="table"><table>
+<thead><tr><th>Dienst</th><th>Wann</th><th>Übertragene Daten</th></tr></thead>
+<tbody>
+<tr><td>download.mapsforge.org (Universität Hamburg / mapsforge-Projekt)</td><td>beim Laden von Karten</td><td>angefragte Kartendatei</td></tr>
+<tr><td>brouter.de</td><td>beim Laden von Routing-Daten</td><td>angefragte Datenkachel</td></tr>
+<tr><td>Overpass-API (overpass-api.de, overpass.private.coffee)</td><td>nach dem Laden einer Karte, zum Speichern der Tankstellen</td><td>Kartenausschnitt (Rechteck von 2° × 2°), nicht die eigene Position</td></tr>
+<tr><td>Photon (photon.komoot.io, komoot GmbH)</td><td>nur bei der Online-Suche</td><td>Suchbegriff und auf ca. 1 km gerundeter Kartenmittelpunkt</td></tr>
+<tr><td>Open-Meteo (open-meteo.com)</td><td>wenn „Wetter und Regenwarnung“ eingeschaltet ist: alle 20 Minuten bei geöffneter Karte, während einer Fahrt alle 15 Minuten</td><td>der auf ca. 1 km gerundete Standort, während einer Route zusätzlich bis zu 7 gerundete Punkte der geplanten Strecke</td></tr>
+<tr><td>Tankerkönig (creativecommons.tankerkoenig.de)</td><td>nur wenn ein eigener API-Schlüssel eingetragen ist, bei der Planung von Tankstopps in Deutschland</td><td>Position der geplanten Tankstelle, API-Schlüssel</td></tr>
+<tr><td>Google-Play-Dienste (Wear-OS-Datenschicht, Google LLC)</td><td>nur Play-Version, nur mit gekoppelter Wear-OS-Uhr, während einer Fahrt</td><td>nächste Abbiegung, Entfernungen, Ankunftszeit, Wetteranzeige und Hinweistext an die eigene Uhr – keine Koordinaten; die Übertragung läuft über Bluetooth/WLAN und kann über Google-Server synchronisiert werden</td></tr>
+</tbody>
+</table></div>
+<p>Die Verarbeitung erfolgt zur Bereitstellung der jeweiligen Funktion
+(Art. 6 Abs. 1 lit. b und f DSGVO). Wetter und Tankerkönig lassen sich in den
+Einstellungen abschalten bzw. bleiben ohne Schlüssel aus; die Online-Suche wird nur auf
+ausdrücklichen Tipp genutzt. Für die Verarbeitung bei diesen Diensten gelten deren
+eigene Datenschutzhinweise.</p>
+
+<h2>3. Notfallfunktion (Sturzerkennung)</h2>
+<p>Die Sturzerkennung ist standardmäßig ausgeschaltet. Wird sie eingeschaltet und ein
+möglicher Sturz erkannt, startet ein Countdown mit Sprachansage. Wird er nicht
+abgebrochen, wird eine Nachricht mit der aktuellen Position an den vom Nutzer
+eingetragenen Notfallkontakt vorbereitet:</p>
+<ul>
+<li>Version aus Google Play: Die SMS-App öffnet sich mit fertigem Text; gesendet wird
+erst nach Bestätigung durch den Nutzer bzw. eine hilfeleistende Person.</li>
+<li>Version „full“ (nicht im Play Store): Die SMS wird automatisch gesendet.</li>
+</ul>
+<p>Die Nachricht geht ausschließlich an die eingetragene Telefonnummer.</p>
+
+<h2>4. Berechtigungen</h2>
+<ul>
+<li><strong>Standort (genau)</strong> – Navigation. Nur während der Nutzung bzw. einer laufenden Fahrt
+(Vordergrunddienst mit dauerhafter Benachrichtigung); kein Standortzugriff im Hintergrund.</li>
+<li><strong>Benachrichtigungen</strong> – Anzeige der laufenden Fahrt und von Downloads.</li>
+<li><strong>Internet / Netzwerkstatus</strong> – Karten-Downloads und die oben genannten Online-Dienste.</li>
+<li><strong>Vordergrunddienste</strong> – Navigation (Standort) und Downloads (Datensynchronisation).</li>
+<li><strong>Android Auto</strong> – Anzeige der Navigation auf einem verbundenen Display.</li>
+<li><strong>SMS senden</strong> – nur Version „full“, nur für die Notfallnachricht.</li>
+</ul>
+
+<h2>5. Ihre Rechte</h2>
+<p>Da der Anbieter keine personenbezogenen Daten erhält oder speichert, können Auskunft,
+Berichtigung und Löschung direkt in der App erfolgen (Ziele, Fahrten und Einstellungen
+löschen oder die App deinstallieren). Bei Fragen wenden Sie sich an die oben genannte
+Adresse. Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
+
+<h2>6. Kartendaten</h2>
+<p>Kartendaten © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a>, verfügbar unter der Open Database License (ODbL).</p>
+
+<footer>Curvezza – Offline-Navigation für Motorradfahrer</footer>
+</main>
+</body>
+</html>
