@@ -1,0 +1,35 @@
+name: Warnpunkte erneuern
+on:
+  schedule:
+    - cron: "17 3 * * 2"   # dienstags 03:17 UTC, wenn der Kartenserver wenig zu tun hat
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: warnpunkte
+jobs:
+  erneuern:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 werkzeug/warnpunkte.py --selbsttest
+      - id: laden
+        run: python3 werkzeug/warnpunkte.py
+        continue-on-error: true
+      - name: Veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add daten
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Warnpunkte erneuert"
+          git pull --rebase
+          git push
+          # Ein Push aus einem Workflow stößt die Webseite nicht von selbst an
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Meldung, falls ein Land zu alt ist
+        if: steps.laden.outcome == 'failure'
+        run: exit 1
